@@ -1,0 +1,1107 @@
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+  width: 100%;
+  height: 120px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e8ef;
+  box-shadow: 0 2px 8px rgba(40, 55, 80, 0.04);
+  position: relative;
+  z-index: 10;
+}
+
+
+/* =========================================
+   TOP HEADER
+========================================= */
+
+.top-header {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  padding: 0 18px 0 8px;
+  gap: 14px;
+}
+
+
+/* =========================================
+   BRAND
+========================================= */
+
+.brand-section {
+  width: 205px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  border-right: 1px solid #e4e7ee;
+  flex-shrink: 0;
+}
+
+.igc-logo {
+  width: 188px;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* =========================================
+   SEARCH
+========================================= */
+
+.search-wrapper {
+  height: 46px;
+  width: min(490px, 32vw);
+
+  display: flex;
+  align-items: center;
+
+  border: 1px solid #dfe4ed;
+  border-radius: 13px;
+
+  padding: 0 12px;
+
+  color: #98a5ba;
+
+  box-shadow:
+    0 2px 7px rgba(37, 52, 78, 0.05);
+
+  flex-shrink: 1;
+}
+
+.search-wrapper input {
+  border: none;
+  outline: none;
+
+  flex: 1;
+
+  font-size: 14px;
+
+  margin-left: 10px;
+
+  color: #50617b;
+
+  background: transparent;
+}
+
+.search-wrapper input::placeholder {
+  color: #9aa7bc;
+}
+
+.shortcut {
+  font-size: 12px;
+
+  color: #62718a;
+
+  border: 1px solid #e0e5ed;
+
+  background: #f8f9fc;
+
+  border-radius: 7px;
+
+  padding: 3px 8px;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   COMPANY SELECTOR
+========================================= */
+
+.company-selector {
+  height: 48px;
+
+  width: 335px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 12px;
+
+  border: 1px solid #e2e7ef;
+
+  border-radius: 15px;
+
+  box-shadow:
+    0 2px 7px rgba(39, 56, 80, 0.04);
+
+  margin-left: auto;
+
+  flex-shrink: 1;
+}
+
+.company-icon {
+  width: 29px;
+  height: 29px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 8px;
+
+  background: linear-gradient(
+    135deg,
+    #a67cff,
+    #7545e5
+  );
+
+  color: white;
+
+  margin-right: 10px;
+}
+
+.company-details {
+  display: flex;
+
+  flex-direction: column;
+
+  flex: 1;
+
+  min-width: 0;
+}
+
+.company-details strong {
+  color: #17243a;
+
+  font-size: 14px;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+}
+
+.branch-badge {
+  width: fit-content;
+
+  margin-top: 2px;
+
+  padding: 2px 8px;
+
+  border-radius: 5px;
+
+  font-size: 8px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.5px;
+
+  color: #693be1;
+
+  background: #eee8ff;
+}
+
+
+/* =========================================
+   DEFAULT SELECTOR
+========================================= */
+
+.default-selector {
+  height: 45px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 0 12px;
+
+  border: 1px solid #e0e5ed;
+
+  border-radius: 14px;
+
+  color: #596a83;
+
+  font-size: 13px;
+
+  white-space: nowrap;
+}
+
+.toggle {
+  width: 47px;
+  height: 25px;
+
+  border-radius: 20px;
+
+  background: #aebbd0;
+
+  padding: 3px;
+
+  display: flex;
+
+  align-items: center;
+}
+
+.toggle-circle {
+  width: 19px;
+  height: 19px;
+
+  background: white;
+
+  border-radius: 50%;
+
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+}
+
+
+/* =========================================
+   ACTIONS
+========================================= */
+
+.header-actions {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  height: 100%;
+}
+
+.header-actions button {
+  border: none;
+
+  background: transparent;
+
+  color: #657590;
+
+  width: 30px;
+  height: 35px;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+
+  position: relative;
+}
+
+.header-actions button:hover {
+  color: #4f3cc9;
+}
+
+.notification-icon span {
+  position: absolute;
+
+  top: 5px;
+  right: 3px;
+
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  background: #7b3ff2;
+
+  border: 1px solid white;
+}
+
+.logout {
+  border-left: 1px solid #e0e4eb !important;
+
+  padding-left: 14px !important;
+
+  margin-left: 2px;
+}
+
+.logout svg {
+  color: #ff526d;
+}
+
+
+/* =========================================
+   PROFILE
+========================================= */
+
+.user-profile {
+  position: relative;
+
+  margin-left: 4px;
+
+  padding-left: 8px;
+
+  border-left: 1px solid #e0e4eb;
+}
+
+.profile-circle {
+  width: 47px;
+  height: 47px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle at center,
+      #9d7cff 0%,
+      #7141e4 60%,
+      #5733bc 100%
+    );
+
+  border: 2px solid #d8ccff;
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.profile-head {
+  width: 13px;
+  height: 13px;
+
+  background: white;
+
+  border-radius: 50%;
+
+  position: absolute;
+
+  top: 8px;
+  left: 15px;
+
+  opacity: 0.9;
+}
+
+.profile-body {
+  width: 29px;
+  height: 16px;
+
+  background: white;
+
+  border-radius: 18px 18px 0 0;
+
+  position: absolute;
+
+  bottom: 4px;
+  left: 7px;
+
+  opacity: 0.9;
+}
+
+.online-dot {
+  position: absolute;
+
+  right: 1px;
+  bottom: 2px;
+
+  width: 9px;
+  height: 9px;
+
+  background: #56e286;
+
+  border-radius: 50%;
+
+  border: 2px solid white;
+}
+
+
+/* =========================================
+   SECOND NAVIGATION BAR
+========================================= */
+
+.navigation-bar {
+  height: 50px;
+
+  display: flex;
+
+  align-items: center;
+
+  padding: 0 20px;
+
+  gap: 25px;
+
+  overflow: hidden;
+
+  white-space: nowrap;
+}
+
+.nav-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  color: #526580;
+
+  font-size: 13px;
+
+  cursor: pointer;
+
+  height: 100%;
+
+  transition: color 0.2s ease;
+}
+
+.nav-item:hover {
+  color: #4934c5;
+}
+
+.nav-icon {
+  display: flex;
+
+  align-items: center;
+
+  color: #9aa8bb;
+}
+
+.nav-item:hover .nav-icon {
+  color: #6e58df;
+}
+
+.nav-chevron {
+  margin-left: -3px;
+
+  color: #8b98ab;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1500px) {
+  .navigation-bar {
+    gap: 17px;
+  }
+
+  .nav-item {
+    font-size: 12px;
+  }
+
+  .company-selector {
+    width: 290px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .company-selector {
+    width: 250px;
+  }
+
+  .search-wrapper {
+    width: 330px;
+  }
+
+  .default-selector {
+    display: none;
+  }
+
+  .navigation-bar {
+    gap: 13px;
+  }
+}
+/* =========================================
+   BRANCH SELECTOR
+========================================= */
+
+.branch-selector-container {
+  position: relative;
+  width: 335px;
+  flex-shrink: 1;
+}
+
+
+/* COMPANY BUTTON */
+
+.company-selector {
+  width: 100%;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 12px;
+
+  border: 1px solid #e2e7ef;
+
+  border-radius: 15px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 2px 7px rgba(39, 56, 80, 0.04);
+
+  cursor: pointer;
+
+  text-align: left;
+
+  color: #17243a;
+}
+
+.company-selector:hover {
+  border-color: #b99cff;
+}
+
+.company-selector-open {
+  border-color: #a87cff;
+
+  box-shadow:
+    0 0 0 2px rgba(126, 78, 240, 0.08);
+}
+
+
+/* COMPANY ICON */
+
+.company-icon {
+  width: 30px;
+  height: 30px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 8px;
+
+  color: white;
+
+  margin-right: 10px;
+
+  flex-shrink: 0;
+}
+
+.company-icon.orange {
+  background: linear-gradient(
+    135deg,
+    #a477ff,
+    #7541e6
+  );
+}
+
+
+/* COMPANY TEXT */
+
+.company-details {
+  display: flex;
+
+  flex-direction: column;
+
+  flex: 1;
+
+  min-width: 0;
+}
+
+.company-details strong {
+  color: #17243a;
+
+  font-size: 14px;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+}
+
+.branch-badge {
+  width: fit-content;
+
+  margin-top: 2px;
+
+  padding: 2px 8px;
+
+  border-radius: 5px;
+
+  font-size: 8px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.5px;
+
+  color: #693be1;
+
+  background: #eee8ff;
+}
+
+
+/* =========================================
+   BRANCH DROPDOWN
+========================================= */
+
+.branch-dropdown {
+  position: absolute;
+
+  top: 56px;
+
+  left: 0;
+
+  width: 375px;
+
+  background: #ffffff;
+
+  border-radius: 20px;
+
+  border: 1px solid #e1e5ed;
+
+  box-shadow:
+    0 12px 30px rgba(36, 49, 72, 0.18);
+
+  overflow: hidden;
+
+  z-index: 1000;
+
+  animation: branchDropdownIn 0.15s ease-out;
+}
+
+
+/* TOP PURPLE LINE */
+
+.branch-dropdown::before {
+  content: "";
+
+  display: block;
+
+  width: 100%;
+
+  height: 5px;
+
+  background: linear-gradient(
+    90deg,
+    #9d9db9,
+    #7440ec
+  );
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.branch-dropdown-title {
+  height: 48px;
+
+  display: flex;
+
+  align-items: center;
+
+  padding: 0 20px;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+
+  color: #8492a7;
+
+  background: #ffffff;
+}
+
+
+/* =========================================
+   ALL BRANCHES
+========================================= */
+
+.all-branches {
+  display: flex;
+
+  align-items: center;
+
+  padding: 15px 22px;
+
+  cursor: pointer;
+
+  transition: background 0.2s;
+}
+
+.all-branches:hover {
+  background: #faf9ff;
+}
+
+.all-branches-icon {
+  width: 43px;
+  height: 43px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  background: #eee9ff;
+
+  color: #7645e8;
+
+  margin-right: 14px;
+}
+
+.all-branches-text {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.all-branches-text strong {
+  color: #5735d4;
+
+  font-size: 15px;
+}
+
+.all-branches-text span {
+  color: #9aa6ba;
+
+  font-size: 12px;
+}
+
+
+/* =========================================
+   DIVIDER
+========================================= */
+
+.branch-divider {
+  height: 1px;
+
+  background: #e9ecf2;
+
+  margin: 0 12px;
+}
+
+
+/* =========================================
+   BRANCH ITEM
+========================================= */
+
+.branch-item {
+  min-height: 70px;
+
+  display: flex;
+
+  align-items: center;
+
+  padding: 8px 22px;
+
+  margin: 2px 10px;
+
+  border-radius: 13px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.1s ease;
+}
+
+.branch-item:hover {
+  background: #f8f6ff;
+}
+
+.selected-branch {
+  background: #f3f0ff;
+}
+
+.selected-branch:hover {
+  background: #f0edff;
+}
+
+
+/* =========================================
+   BRANCH AVATAR
+========================================= */
+
+.branch-avatar {
+  width: 43px;
+  height: 43px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  border-radius: 11px;
+
+  color: white;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  margin-right: 14px;
+
+  box-shadow:
+    0 3px 7px rgba(30, 40, 60, 0.12);
+}
+
+
+/* ORANGE */
+
+.branch-avatar.orange {
+  background: linear-gradient(
+    135deg,
+    #ffb000,
+    #ed8600
+  );
+}
+
+
+/* BLUE */
+
+.branch-avatar.blue {
+  background: linear-gradient(
+    135deg,
+    #1cc4df,
+    #08a5c2
+  );
+}
+
+
+/* GREEN */
+
+.branch-avatar.green {
+  background: linear-gradient(
+    135deg,
+    #2acb91,
+    #08a978
+  );
+}
+
+
+/* =========================================
+   BRANCH INFO
+========================================= */
+
+.branch-info {
+  min-width: 0;
+
+  flex: 1;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.branch-name-row {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  min-width: 0;
+}
+
+.branch-name-row strong {
+  color: #5a30d3;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+}
+
+.branch-info > span {
+  color: #9aa6ba;
+
+  font-size: 12px;
+}
+
+
+/* =========================================
+   MAIN BADGE
+========================================= */
+
+.main-badge {
+  flex-shrink: 0;
+
+  padding: 3px 9px;
+
+  border-radius: 6px;
+
+  background: #e8ddff;
+
+  color: #713ee2;
+
+  font-size: 9px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.5px;
+}
+
+
+/* =========================================
+   CHECK
+========================================= */
+
+.selected-check {
+  color: #7a3ff0;
+
+  flex-shrink: 0;
+
+  margin-left: 8px;
+
+  stroke-width: 3;
+}
+
+
+/* =========================================
+   ANIMATION
+========================================= */
+
+@keyframes branchDropdownIn {
+
+  from {
+    opacity: 0;
+
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1500px) {
+
+  .branch-selector-container {
+    width: 290px;
+  }
+
+  .branch-dropdown {
+    width: 360px;
+  }
+
+}
+
+@media (max-width: 1200px) {
+
+  .branch-selector-container {
+    width: 250px;
+  }
+
+}
+/* =========================================
+   BRAND TOGGLE
+========================================= */
+
+.brand-toggle-wrapper {
+  height: 45px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 0 10px 0 14px;
+
+  border: 1px solid #e4e7ef;
+
+  border-radius: 24px;
+
+  background: #ffffff;
+
+  white-space: nowrap;
+}
+
+.brand-toggle-label {
+  color: #5e35d4;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+
+/* TOGGLE */
+
+.brand-toggle {
+  width: 51px;
+
+  height: 28px;
+
+  border: none;
+
+  padding: 3px;
+
+  border-radius: 20px;
+
+  background: #c3cad7;
+
+  cursor: pointer;
+
+  display: flex;
+
+  align-items: center;
+
+  transition: background 0.25s ease;
+}
+
+
+/* TOGGLE ON */
+
+.brand-toggle.active {
+  background: linear-gradient(
+    135deg,
+    #a06aff,
+    #7540e8
+  );
+
+  justify-content: flex-end;
+}
+
+
+/* TOGGLE OFF */
+
+.brand-toggle:not(.active) {
+  justify-content: flex-start;
+}
+
+
+/* CIRCLE */
+
+.brand-toggle-circle {
+  width: 22px;
+
+  height: 22px;
+
+  border-radius: 50%;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 1px 5px rgba(0, 0, 0, 0.2);
+
+  transition:
+    transform 0.25s ease;
+}
+
+
+/* =========================================
+   THEME BUTTON
+========================================= */
+
+.theme-button {
+  transition:
+    transform 0.2s ease,
+    color 0.2s ease;
+}
+
+.theme-button:hover {
+  transform: rotate(15deg);
+}

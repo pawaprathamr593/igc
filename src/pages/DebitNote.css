@@ -1,0 +1,605 @@
+/* ================================
+   DEBIT NOTE PAGE
+================================ */
+
+.debit-page {
+  min-height: calc(100vh - 120px);
+  padding: 24px 28px;
+  background: #f6f8fb;
+}
+
+
+/* ================================
+   HEADER STRIP
+================================ */
+
+.debit-page .cstrip {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 78px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e5e9ef;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(20, 30, 50, 0.04);
+}
+
+.debit-page .cstrip__accent {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: #dc2626;
+}
+
+.debit-page .cstrip__glow {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 180px;
+  height: 100%;
+  background: rgba(220, 38, 38, 0.035);
+  pointer-events: none;
+}
+
+.debit-page .cstrip__left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.debit-page .cstrip__avatar-wrap {
+  position: relative;
+}
+
+.debit-page .cstrip__avatar {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+}
+
+.debit-page .cstrip__online-dot {
+  position: absolute;
+  right: -2px;
+  bottom: -2px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #dc2626;
+  border: 2px solid #ffffff;
+}
+
+.debit-page .cstrip__title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #172033;
+}
+
+.debit-page .cstrip__sub {
+  margin-top: 3px;
+  font-size: 12px;
+  color: #7a8495;
+}
+
+.debit-page .cstrip__action-btn {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 7px;
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.debit-page .cstrip__action-btn:hover {
+  background: #b91c1c;
+  transform: translateY(-1px);
+}
+
+
+/* ================================
+   LIST CONTAINER
+================================ */
+
+.debit-list {
+  background: #ffffff;
+  border: 1px solid #e5e9ef;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(20, 30, 50, 0.03);
+}
+
+
+/* ================================
+   TOOLBAR
+================================ */
+
+.debit-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.debit-toolbar-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #263247;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.debit-count {
+  min-width: 22px;
+  padding: 2px 7px;
+  border-radius: 10px;
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 10px;
+  text-align: center;
+}
+
+.debit-search {
+  width: 250px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 9px;
+  border: 1px solid #dfe4eb;
+  border-radius: 7px;
+  color: #8993a3;
+  background: #ffffff;
+}
+
+.debit-search:focus-within {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.08);
+}
+
+.debit-search input {
+  flex: 1;
+  width: 100%;
+  border: 0;
+  outline: none;
+  font-size: 12px;
+  color: #263247;
+  background: transparent;
+}
+
+.debit-search input::placeholder {
+  color: #a0a8b5;
+}
+
+.debit-search button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  color: #8993a3;
+  cursor: pointer;
+}
+
+
+/* ================================
+   TABLE
+================================ */
+
+.debit-table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.debit-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.debit-table thead {
+  background: #f8fafc;
+}
+
+.debit-table th {
+  padding: 11px 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e9ef;
+  color: #7b8494;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.debit-table td {
+  padding: 13px 14px;
+  border-bottom: 1px solid #edf0f4;
+  color: #505b6d;
+  white-space: nowrap;
+}
+
+.debit-table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.debit-table tbody tr:hover {
+  background: #fffafa;
+}
+
+.debit-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.debit-table td strong {
+  color: #263247;
+  font-weight: 600;
+}
+
+.debit-code {
+  color: #dc2626;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.debit-empty {
+  padding: 45px !important;
+  text-align: center !important;
+  color: #929aaa !important;
+}
+
+
+/* ================================
+   STATUS
+================================ */
+
+.debit-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.debit-status > span {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+}
+
+.debit-status.approved {
+  color: #15803d;
+  background: #f0fdf4;
+}
+
+.debit-status.approved > span {
+  background: #22c55e;
+}
+
+.debit-status.pending {
+  color: #b45309;
+  background: #fffbeb;
+}
+
+.debit-status.pending > span {
+  background: #f59e0b;
+}
+
+.debit-status.draft {
+  color: #64748b;
+  background: #f1f5f9;
+}
+
+.debit-status.draft > span {
+  background: #94a3b8;
+}
+
+
+/* ================================
+   ACTIONS
+================================ */
+
+.debit-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.debit-actions button {
+  width: 29px;
+  height: 29px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.15s ease;
+}
+
+.debit-view-btn {
+  border: 1px solid #dbeafe;
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.debit-view-btn:hover {
+  background: #dbeafe;
+}
+
+.debit-edit-btn {
+  border: 1px solid #fef3c7;
+  background: #fffbeb;
+  color: #d97706;
+}
+
+.debit-edit-btn:hover {
+  background: #fef3c7;
+}
+
+.debit-delete-btn {
+  border: 1px solid #fee2e2;
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.debit-delete-btn:hover {
+  background: #fee2e2;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+.debit-footer {
+  padding: 11px 18px;
+  border-top: 1px solid #edf0f4;
+  color: #929aaa;
+  font-size: 11px;
+}
+
+
+/* ================================
+   MODAL
+================================ */
+
+.debit-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(3px);
+}
+
+.debit-modal,
+.debit-view-modal {
+  width: min(560px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.2);
+}
+
+.debit-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 19px 20px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.debit-modal-header h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 17px;
+}
+
+.debit-modal-header p {
+  margin: 4px 0 0;
+  color: #8a93a2;
+  font-size: 11px;
+}
+
+.debit-modal-header > button {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 6px;
+  background: #f4f6f8;
+  color: #687385;
+  cursor: pointer;
+}
+
+.debit-modal-header > button:hover {
+  background: #e9edf2;
+}
+
+
+/* ================================
+   FORM
+================================ */
+
+.debit-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  padding: 20px;
+}
+
+.debit-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.debit-field label {
+  color: #4c5668;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.debit-field input,
+.debit-field select,
+.debit-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 10px;
+  border: 1px solid #dfe4eb;
+  border-radius: 6px;
+  outline: none;
+  color: #263247;
+  background: #ffffff;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.debit-field textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.debit-field input:focus,
+.debit-field select:focus,
+.debit-field textarea:focus {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.08);
+}
+
+.debit-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 14px 20px;
+  border-top: 1px solid #edf0f4;
+}
+
+.debit-cancel-btn,
+.debit-submit-btn {
+  padding: 9px 15px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.debit-cancel-btn {
+  border: 1px solid #dfe4eb;
+  background: #ffffff;
+  color: #5f6978;
+}
+
+.debit-cancel-btn:hover {
+  background: #f8fafc;
+}
+
+.debit-submit-btn {
+  border: 0;
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.debit-submit-btn:hover {
+  background: #b91c1c;
+}
+
+
+/* ================================
+   DETAILS
+================================ */
+
+.debit-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 20px;
+}
+
+.debit-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px;
+  border: 1px solid #edf0f4;
+  border-radius: 7px;
+  background: #fafbfc;
+}
+
+.debit-detail-item span:first-child {
+  color: #8a93a2;
+  font-size: 10px;
+}
+
+.debit-detail-item strong {
+  color: #263247;
+  font-size: 12px;
+}
+
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .debit-page {
+    padding: 16px;
+  }
+
+  .debit-page .cstrip {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .debit-page .cstrip__action-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .debit-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .debit-search {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .debit-form,
+  .debit-details {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family:
+    Inter,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  background: #f5f7fc;
+
+  color: #17243a;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+
+/* =========================================
+   HOME PAGE
+========================================= */
+
+.home-page {
+  min-height: calc(100vh - 120px);
+
+  background: #f5f7fc;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  position: relative;
+}
+
+
+/* =========================================
+   CENTER CONTENT
+========================================= */
+
+.welcome-box {
+  text-align: center;
+
+  transform: translateY(-8px);
+}
+
+
+/* =========================================
+   CENTER IGC LOGO
+========================================= */
+
+.welcome-logo {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  margin-bottom: 18px;
+}
+
+.logo-symbol {
+  font-size: 68px;
+
+  line-height: 1;
+
+  color: #b09355;
+
+  transform: rotate(-10deg);
+
+  margin-right: 10px;
+}
+
+.logo-text {
+  font-family: Arial, sans-serif;
+
+  font-size: 74px;
+
+  line-height: 1;
+
+  font-weight: 500;
+
+  letter-spacing: -5px;
+
+  background: linear-gradient(
+    100deg,
+    #b53b39,
+    #ef4e22
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+/* =========================================
+   IDIMS
+========================================= */
+
+.welcome-box h1 {
+  font-size: 23px;
+
+  font-weight: 700;
+
+  color: #111c2d;
+
+  margin-top: 5px;
+
+  margin-bottom: 13px;
+}
+
+.welcome-box p {
+  font-size: 14px;
+
+  color: #65758e;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .brand-section {
+    width: 160px;
+  }
+
+  .igc-logo {
+    width: 145px;
+  }
+
+  .search-wrapper {
+    width: 280px;
+  }
+
+  .company-selector {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .search-wrapper {
+    display: none;
+  }
+
+  .navigation-bar {
+    overflow-x: auto;
+  }
+
+  .top-header {
+    justify-content: space-between;
+  }
+
+  .brand-section {
+    border: none;
+  }
+
+  .header-actions {
+    gap: 2px;
+  }
+
+  .welcome-logo {
+    transform: scale(0.75);
+  }
+}
